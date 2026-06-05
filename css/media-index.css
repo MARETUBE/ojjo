@@ -49,6 +49,9 @@
 .footer_hr{
     width: 100%;
 }
+.footerrow_svghell{
+    width: 100%;
+}
 }
 
 
@@ -81,5 +84,23 @@
 }
 .footercol-4{
     width: 50%;
+}
+.footercol-4{
+    width: 50%;
+}
+.footerrow{
+    justify-content: space-around;      
+}
+.footerrow_content{
+    margin-bottom: 30px;
+    justify-content: center;
+    align-items: center;
+}
+p {
+    text-align: center !important;
+}
+.footer_hr{
+    margin: 10px 0 30px 0;
+    width: 185px;
 }
 }
